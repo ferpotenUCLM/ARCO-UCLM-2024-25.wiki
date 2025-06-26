@@ -1,6 +1,6 @@
 # DPC++ Parallelism in Hyperspectral Anomaly Detection Project
 
-## Overview of DPC++ Implementation
+## DPC++ Implementation
 
 This project leverages Intel's DPC++ (Data Parallel C++) to accelerate hyperspectral image processing through heterogeneous computing. The implementation focuses on parallelizing key computational kernels across CPU and GPU devices.
 
@@ -137,22 +137,6 @@ The parallel implementation shows significant improvements:
 3. **Debug Outputs**: Use VERBOSE_DBG flags for detailed inspection
 4. **Intel Advisor**: Analyze parallel regions and dependencies
 
-## Conclusion
-
-The DPC++ parallel implementation provides substantial performance gains while maintaining algorithmic correctness. Key benefits include:
-
-- 8-9x speedup for critical operations
-- Portable across different hardware (GPU/CPU)
-- Efficient memory management through USM
-- Maintainable code structure with clear parallel regions
-
-Future improvements could explore:
-- Asynchronous kernel execution
-- More advanced memory access patterns
-- Dynamic work-group sizing based on device capabilities
-
-
-# Hyperspectral Anomaly Detection: Parallel Optimization with OpenMP
 
 ## Overview
 
