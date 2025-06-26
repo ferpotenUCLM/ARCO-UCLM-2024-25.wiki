@@ -63,4 +63,4 @@ make all
 - Bitwise comparison of intermediate results
 - Statistical analysis of output distributions
 
-[Explore the Documentation →](/docs)
+[Explore the Documentation →](https://github.com/ferpotenUCLM/ARCO-UCLM-2024-25/wiki/Parallelism-DPC)
