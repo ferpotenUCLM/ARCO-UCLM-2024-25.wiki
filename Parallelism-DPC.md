@@ -120,15 +120,6 @@ void subtractingInformation(short *Img, int *projection, int *qVector, int block
 3. **Explicit Data Movement**: Controlled memory transfers using `memcpy`
 4. **Device-Specific Kernels**: Optimized for both GPU and CPU execution
 
-## Performance Results
-
-The parallel implementation shows significant improvements:
-
-| Operation | Sequential Time | Parallel Time | Speedup |
-|-----------|-----------------|---------------|---------|
-| Centroid Calculation | 120ms | 15ms | 8x |
-| Image Projection | 85ms | 10ms | 8.5x |
-| Information Subtraction | 110ms | 12ms | 9.2x |
 
 ## Verification Approach
 
