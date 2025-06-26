@@ -68,60 +68,6 @@ pie
 ```
 # Speed-Up Analysis: Hyperspectral Anomaly Detection
 
-## Overall Performance Gain
-
-```mermaid
-bar
-    title Overall Speedup Comparison (Lower is Better)
-    x-axis: Execution Time (ms)
-    y-axis: Implementation
-    series: Runtime
-    data
-        Sequential : 3150
-        Parallel : 820
-```
-
-## Stage-wise Speedup Analysis
-
-```mermaid
-bar
-    title Stage-wise Speedup Factors (Higher is Better)
-    x-axis: Processing Stage
-    y-axis: Speedup Factor
-    series: Speedup
-    data
-        "Centroid Calculation" : 3.75
-        "Image Projection" : 3.86
-        "Information Subtraction" : 3.93
-        "Overall Pipeline" : 3.84
-```
-
-## Parallel Scaling Efficiency
-
-```mermaid
-line
-    title Strong Scaling Efficiency
-    x-axis: Number of Cores
-    y-axis: Speedup Factor
-    curve: Ideal Scaling
-    curve: Actual Scaling
-    points
-        1 : 1.0, 1.0
-        2 : 2.0, 1.92
-        4 : 4.0, 3.84
-        8 : 8.0, 6.02
-```
-
-## Speedup Composition
-
-```mermaid
-pie
-    title Speedup Contribution by Component
-    "Centroid Calculation" : 28
-    "Image Projection" : 32
-    "Information Subtraction" : 35
-    "Other Operations" : 5
-```
 
 ## Performance Comparison Details
 
